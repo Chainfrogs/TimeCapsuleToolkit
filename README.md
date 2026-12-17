@@ -1,9 +1,5 @@
 # Time Capsule Toolkit
 
-![license MIT](https://img.shields.io/badge/license-MIT-blue) ![platform Windows](https://img.shields.io/badge/platform-Windows-lightgrey) ![python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
-
-> Unofficial community project. Not affiliated with or endorsed by Apple. AirPort, Time Capsule and AirPort Utility are Apple trademarks. Provided as is, with no warranty: changing settings or files on the unit can make it unreachable, so take a Config backup first. Only use it on devices you own.
-
 A Windows desktop app (Python + tkinter) for an old Apple AirPort / Time Capsule, built around a 2009 Time Capsule 1TB with SSH enabled on a rooted unit.
 
 ## Run it
@@ -69,16 +65,3 @@ Old firmware only offers legacy crypto (diffie-hellman-group1-sha1, ssh-dss). Th
 ## Tests
 
 `python -m unittest test_toolkit test_integration` runs the unit tests and an end-to-end test against an in-process fake SSH server (uploads, downloads, boot script editing, config backup and restore, port forwarding, SOCKS). `test_gui.py` (run with `xvfb-run` on Linux) drives the real window under a virtual display. None of this was run against a real Time Capsule: command output on your firmware may need small adjustments.
-
-## Download
-
-Grab `TimeCapsuleToolkit-Setup-<version>.exe` from the Releases page. Check it against `SHA256SUMS`.
-
-## Credits
-
-- AirPort `acp` documentation: samuelthomas2774/airport wiki; x56/airpyrt-tools.
-- Modern Samba for Gen 1-4: [TimeCapsuleSMB](https://github.com/jamesyc/TimeCapsuleSMB) (separate project).
-
-## License
-
-MIT, see `LICENSE`.
